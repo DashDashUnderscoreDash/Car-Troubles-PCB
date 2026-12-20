@@ -1,0 +1,652 @@
+{
+  "version": "2.0.0",
+  "meta": {
+    "name": "Exploding Van",
+    "author": "Dashkeebs",
+    "notes": "Funky alternative uniform stag minivan?",
+    "created": "2026-08-19T02:56:15.363Z",
+    "modified": "2026-08-19T02:56:15.363Z"
+  },
+  "settings": {
+    "unitSize": 54,
+    "keySpacing": 1
+  },
+  "keys": [
+    {
+      "id": "key_1781988713119_0_a97gwkt",
+      "x": 0.5,
+      "y": 0,
+      "width": 1,
+      "height": 1,
+      "color": "#d3abab",
+      "profile": "DCS",
+      "labels": [
+        "Esc"
+      ]
+    },
+    {
+      "id": "key_1781988713119_1_ufpstsy",
+      "x": 2,
+      "y": 0,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "Q"
+      ]
+    },
+    {
+      "id": "key_1781988713119_2_yom73e6",
+      "x": 3,
+      "y": 0,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "W"
+      ]
+    },
+    {
+      "id": "key_1781988713119_3_xybt4w9",
+      "x": 4,
+      "y": 0,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "E"
+      ]
+    },
+    {
+      "id": "key_1781988713119_4_g7h067f",
+      "x": 5,
+      "y": 0,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "R"
+      ]
+    },
+    {
+      "id": "key_1781988713119_5_l2psejk",
+      "x": 6,
+      "y": 0,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "T"
+      ]
+    },
+    {
+      "id": "key_1781988713119_6_ne2e3up",
+      "x": 7,
+      "y": 0,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "Y"
+      ]
+    },
+    {
+      "id": "key_1781988713119_7_3fhsirh",
+      "x": 8,
+      "y": 0,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "U"
+      ]
+    },
+    {
+      "id": "key_1781988713119_8_ou2bq83",
+      "x": 9,
+      "y": 0,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "I"
+      ]
+    },
+    {
+      "id": "key_1781988713119_9_x14f22f",
+      "x": 10,
+      "y": 0,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "O"
+      ]
+    },
+    {
+      "id": "key_1781988713119_10_vkkde54",
+      "x": 11,
+      "y": 0,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "P"
+      ]
+    },
+    {
+      "id": "key_1781988713119_11_dot116l",
+      "x": 12.5,
+      "y": 0,
+      "width": 1.75,
+      "height": 1,
+      "color": "#abd3b3",
+      "profile": "DCS",
+      "labels": [
+        "Backspace"
+      ]
+    },
+    {
+      "id": "key_1781988713119_12_fo1t9xz",
+      "x": 0.5,
+      "y": 1,
+      "width": 1.25,
+      "height": 1,
+      "color": "#d3abab",
+      "profile": "DCS",
+      "labels": [
+        "Tab"
+      ]
+    },
+    {
+      "id": "key_1781988713119_13_3nfl4ur",
+      "x": 2.25,
+      "y": 1,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "A"
+      ]
+    },
+    {
+      "id": "key_1781988713119_14_iwdw61a",
+      "x": 3.25,
+      "y": 1,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "S"
+      ]
+    },
+    {
+      "id": "key_1781988713119_15_dy6lobf",
+      "x": 4.25,
+      "y": 1,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "D"
+      ]
+    },
+    {
+      "id": "key_1781988713119_16_hriawwo",
+      "x": 5.25,
+      "y": 1,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "F"
+      ],
+      "frontLegends": [
+        "",
+        "Scoop",
+        ""
+      ],
+      "nub": true
+    },
+    {
+      "id": "key_1781988713119_17_oyq5kw8",
+      "x": 6.25,
+      "y": 1,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "G"
+      ]
+    },
+    {
+      "id": "key_1781988713119_18_z1ekdjk",
+      "x": 7.25,
+      "y": 1,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "H"
+      ]
+    },
+    {
+      "id": "key_1781988713119_19_4m66pu9",
+      "x": 8.25,
+      "y": 1,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "J"
+      ],
+      "frontLegends": [
+        "",
+        "Scoop",
+        ""
+      ],
+      "nub": true
+    },
+    {
+      "id": "key_1781988713120_20_kmzninm",
+      "x": 9.25,
+      "y": 1,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "K"
+      ]
+    },
+    {
+      "id": "key_1781988713120_21_c3ud3ui",
+      "x": 10.25,
+      "y": 1,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "L"
+      ]
+    },
+    {
+      "id": "key_1781988713120_22_2nqt0k9",
+      "x": 11.25,
+      "y": 1,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        ":"
+      ]
+    },
+    {
+      "id": "key_1781988713120_23_4t2a3ju",
+      "x": 12.75,
+      "y": 1,
+      "width": 1.5,
+      "height": 1,
+      "color": "#abd3b3",
+      "profile": "DCS",
+      "labels": [
+        "Enter"
+      ]
+    },
+    {
+      "id": "key_1781988713120_24_vajafci",
+      "x": 0.5,
+      "y": 2,
+      "width": 1.5,
+      "height": 1,
+      "color": "#d3abab",
+      "profile": "DCS",
+      "labels": [
+        "Shift"
+      ]
+    },
+    {
+      "id": "key_1781988713120_25_gnartf9",
+      "x": 2.5,
+      "y": 2,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "Z"
+      ]
+    },
+    {
+      "id": "key_1781988713120_26_q47qv5x",
+      "x": 3.5,
+      "y": 2,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "X"
+      ]
+    },
+    {
+      "id": "key_1781988713120_27_pjzwhg5",
+      "x": 4.5,
+      "y": 2,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "C"
+      ]
+    },
+    {
+      "id": "key_1781988713120_28_k47bwnd",
+      "x": 5.5,
+      "y": 2,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "V"
+      ]
+    },
+    {
+      "id": "key_1781988713120_29_98ngrj9",
+      "x": 6.5,
+      "y": 2,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "B"
+      ]
+    },
+    {
+      "id": "key_1781988713120_30_kpbnooc",
+      "x": 7.5,
+      "y": 2,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "N"
+      ]
+    },
+    {
+      "id": "key_1781988713120_31_ppbxoeu",
+      "x": 8.5,
+      "y": 2,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "M"
+      ]
+    },
+    {
+      "id": "key_1781988713120_32_bf3drs4",
+      "x": 9.5,
+      "y": 2,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        ","
+      ]
+    },
+    {
+      "id": "key_1781988713120_33_4k6e35m",
+      "x": 10.5,
+      "y": 2,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "."
+      ]
+    },
+    {
+      "id": "key_1781988713120_34_2mqun0f",
+      "x": 11.5,
+      "y": 2,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "?"
+      ]
+    },
+    {
+      "id": "key_1781988713120_35_95mwjsz",
+      "x": 13,
+      "y": 2,
+      "width": 1.25,
+      "height": 1,
+      "color": "#d3abab",
+      "profile": "DCS",
+      "labels": [
+        "Shift"
+      ]
+    },
+    {
+      "id": "key_1781988713120_36_frdezra",
+      "x": 0.5,
+      "y": 3,
+      "width": 1.25,
+      "height": 1,
+      "color": "#d3abab",
+      "profile": "DCS",
+      "labels": [
+        "Ctrl"
+      ]
+    },
+    {
+      "id": "key_1781988713120_37_hb2bpsw",
+      "x": 2.25,
+      "y": 3,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "Win"
+      ]
+    },
+    {
+      "id": "key_1781988713120_38_cpd5om7",
+      "x": 3.25,
+      "y": 3,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "Alt"
+      ]
+    },
+    {
+      "id": "key_1781988713120_39_cqi4pei",
+      "x": 4.5,
+      "y": 3.25,
+      "width": 3,
+      "height": 1,
+      "color": "#99b7d6",
+      "profile": "DCS",
+      "labels": [
+        "3"
+      ]
+    },
+    {
+      "id": "key_1781988713120_40_e6p4kfm",
+      "x": 7.5,
+      "y": 3.25,
+      "width": 3,
+      "height": 1,
+      "color": "#99b7d6",
+      "profile": "DCS",
+      "labels": [
+        "3"
+      ]
+    },
+    {
+      "id": "key_1781988713120_42_5n1kmle",
+      "x": 10.75,
+      "y": 3,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "Alt"
+      ]
+    },
+    {
+      "id": "key_1781988713120_43_js0t2kf",
+      "x": 11.75,
+      "y": 3,
+      "width": 1,
+      "height": 1,
+      "color": "#bdbdbd",
+      "profile": "DCS",
+      "labels": [
+        "Win"
+      ]
+    },
+    {
+      "id": "key_1781988713120_44_ovbd1zs",
+      "x": 13.25,
+      "y": 3,
+      "width": 1,
+      "height": 1,
+      "color": "#d3abab",
+      "profile": "DCS",
+      "labels": [
+        "Ctrl"
+      ]
+    },
+    {
+      "id": "key_1786076377793_0_lq53hsk",
+      "x": 4.5,
+      "y": 4.5,
+      "width": 1.25,
+      "height": 1,
+      "color": "#99b7d6",
+      "profile": "DCS",
+      "labels": [
+        "1.25"
+      ]
+    },
+    {
+      "id": "key_1786076378971_1_t1f77oi",
+      "x": 5.75,
+      "y": 4.5,
+      "width": 1.75,
+      "height": 1,
+      "color": "#99b7d6",
+      "profile": "DCS",
+      "labels": [
+        "1.75"
+      ]
+    },
+    {
+      "id": "key_1786076401148_2_195eczz",
+      "x": 7.5,
+      "y": 4.5,
+      "width": 1.75,
+      "height": 1,
+      "color": "#99b7d6",
+      "profile": "DCS",
+      "labels": [
+        "1.75"
+      ]
+    },
+    {
+      "id": "key_1786076408726_3_s35e58u",
+      "x": 9.25,
+      "y": 4.5,
+      "width": 1.25,
+      "height": 1,
+      "color": "#99b7d6",
+      "profile": "DCS",
+      "labels": [
+        "1.25"
+      ]
+    },
+    {
+      "id": "key_1786076420936_4_xb2kmby",
+      "x": 4.5,
+      "y": 5.5,
+      "width": 6,
+      "height": 1,
+      "color": "#99b7d6",
+      "profile": "OEM",
+      "labels": [
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "6"
+      ]
+    },
+    {
+      "id": "key_1786939905068_0_q0k04ar",
+      "x": 14.75,
+      "y": 1,
+      "width": 1.5,
+      "height": 1,
+      "x2": 0.75,
+      "y2": -1,
+      "width2": 0.75,
+      "height2": 2,
+      "color": "#abd3b3",
+      "profile": "OEM",
+      "labels": [
+        "Enter"
+      ]
+    },
+    {
+      "id": "key_1786939907490_1_g159kin",
+      "x": 14.5,
+      "y": 0,
+      "width": 1,
+      "height": 1,
+      "color": "#abd3b3",
+      "profile": "OEM",
+      "labels": [
+        "Bkspc"
+      ]
+    }
+  ]
+}
