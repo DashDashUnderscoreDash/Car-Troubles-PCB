@@ -24,7 +24,6 @@ Car Troubles is:
 ![KLC layout](https://github.com/DashDashUnderscoreDash/Car-Troubles-PCB/blob/main/Images/Car%20Troubles%20KLC.jpg)
 
 ### PCB front (STILL NEED TO TAKE THESE PICS)
-![PCB Front]()
 
 ### Full build front
 ![PCB Front](https://github.com/DashDashUnderscoreDash/Car-Troubles-PCB/blob/main/Images/Distortion%20Car%20Troubles%204%20-%20169%20-%201080.png)
